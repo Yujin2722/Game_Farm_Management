@@ -1,0 +1,52 @@
+name: gamefarm
+description: "A new Flutter project."
+publish_to: "none"
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  video_player: ^2.9.5
+  flutter_launcher_icons: ^0.14.3
+  shared_preferences: ^2.5.3
+  sqflite: ^2.4.2
+  path: ^1.9.1
+  mask_text_input_formatter: ^2.9.0
+  fl_chart: ^1.0.0
+  image_picker: ^1.1.2
+  flutter_pdfview: ^1.4.0+1
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/vids/splashvid.mp4
+    - assets/images/farm_logo.png
+    - assets/images/logo.png
+    - assets/images/home.png
+    - assets/images/breeding.png
+    - assets/images/health.png
+    - assets/images/inventory.png
+    - assets/images/reports.png
+    - assets/images/customers.png
+    - assets/images/guide.png
+    - assets/images/fowlfight.gif
+    - assets/user_guide.pdf
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"
+
+
